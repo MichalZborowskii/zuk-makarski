@@ -6,10 +6,10 @@
   --ink:#2c3031;
   --muted:#565c5d;
   --line:#cfd3d3;
-  --teal:#59a4a0;
-  --teal-dark:#2b6965;
+  --teal:#009f3c;
+  --teal-dark:#006f2a;
   --graphite:#4c5152;
-  --green-deep:#1e4b48;
+  --green-deep:#0c4321;
   --on-dark:#ffffff;
   --font:"Source Sans 3","Source Sans Pro","Segoe UI",Arial,sans-serif;
 }
@@ -135,11 +135,11 @@ h2{font-size:1.5rem;line-height:1.25;font-weight:700;text-wrap:balance}
 .kicker{font-weight:600;color:var(--teal-dark);text-transform:uppercase;letter-spacing:.06em;font-size:.9rem}
 .panel{background:var(--teal-dark);color:var(--on-dark);padding:24px 24px 8px}
 .panel h2{font-size:1.25rem;padding-bottom:16px}
-.panel .links,.panel .links li{border-color:#5d8f8c}
+.panel .links,.panel .links li{border-color:#3f9160}
 .panel .links li:last-child{border-bottom:0}
 .panel .links a{color:var(--on-dark)}
-.panel .links a::after{color:#9fd3cf}
-.panel .links a:hover{color:#9fd3cf}
+.panel .links a::after{color:#a6e6bc}
+.panel .links a:hover{color:#a6e6bc}
 .panel a:focus-visible{outline-color:var(--on-dark)}
 
 /* karty usług */
