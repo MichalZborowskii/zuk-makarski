@@ -203,19 +203,22 @@ h2{font-size:1.5rem;line-height:1.25;font-weight:700;text-wrap:balance}
 @media (max-width:520px){
   .photos img{aspect-ratio:auto;height:auto}
   .foot .wrap{grid-template-columns:minmax(0,1fr)}
-  .util .row:not(.tel){display:none}
-  .util .wrap{justify-content:flex-end}
+  .util{font-size:.9rem}
+  .util .wrap{gap:0 12px}
+  .util .row{gap:6px}
+  .util .tel{font-size:1.05rem}
   .cards{grid-template-columns:minmax(0,1fr);gap:12px}
   .cards a{flex-direction:row;align-items:stretch}
-  .cards a{align-items:center}
-  .cards img{width:120px;height:90px;aspect-ratio:auto;flex-shrink:0}
+  .cards a{position:relative;padding-left:120px;min-height:106px}
+  .cards img{position:absolute;left:0;top:0;width:120px;height:100%;aspect-ratio:auto;object-fit:contain;background:var(--band);padding:8px}
+  .cards img.fit{object-fit:scale-down}
   .cards span{align-self:stretch}
   .cards span{border-top:0;border-left:3px solid var(--teal);padding:12px 14px;justify-content:center}
   .cards b{font-size:1.05rem}
   .cards i{font-size:.95rem}
   .cards em{display:none}
-  .cards .lead a{flex-direction:column}
-  .cards .lead img{width:100%;height:auto;aspect-ratio:4/3}
+  .cards .lead a{flex-direction:column;padding-left:0}
+  .cards .lead img{position:static;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;padding:0}
   .cards .lead span{border-left:0;border-top:3px solid var(--teal);padding:14px}
   .cards .lead em{display:block}
   .phones{flex-direction:column;gap:0}
