@@ -44,9 +44,9 @@ h2{font-size:1.5rem;line-height:1.25;font-weight:700;text-wrap:balance}
 
 /* strona główna */
 .actions{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;font-weight:600;text-decoration:none;border:2px solid var(--graphite);background:var(--graphite);color:var(--on-dark)}
-.btn:hover{background:var(--ink);border-color:var(--ink)}
-.btn.alt{background:var(--bg);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;font-weight:600;text-decoration:none;border:2px solid var(--teal-dark);background:var(--teal-dark);color:var(--on-dark)}
+.btn:hover{background:var(--green-deep);border-color:var(--green-deep)}
+.btn.alt{background:var(--bg);color:var(--teal-dark)}
 .btn.alt:hover{background:var(--band)}
 
 /* listy odnośników */
