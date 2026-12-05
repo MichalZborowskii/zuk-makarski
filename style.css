@@ -210,8 +210,8 @@ h2{font-size:1.5rem;line-height:1.25;font-weight:700;text-wrap:balance}
   .cards{grid-template-columns:minmax(0,1fr);gap:12px}
   .cards a{flex-direction:row;align-items:stretch}
   .cards a{position:relative;padding-left:120px;min-height:106px}
-  .cards img{position:absolute;left:0;top:0;width:120px;height:100%;aspect-ratio:auto;object-fit:contain;background:var(--band);padding:8px}
-  .cards img.fit{object-fit:scale-down}
+  .cards img{position:absolute;left:0;top:0;width:120px;height:100%;aspect-ratio:auto;object-fit:cover}
+  .cards img.fit{object-fit:scale-down;background:var(--bg);padding:8px}
   .cards span{align-self:stretch}
   .cards span{border-top:0;border-left:3px solid var(--teal);padding:12px 14px;justify-content:center}
   .cards b{font-size:1.05rem}
