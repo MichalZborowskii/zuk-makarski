@@ -18,7 +18,13 @@
     nav.querySelectorAll('a').forEach(function(a){
       a.addEventListener('click', closeMenu);
     });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); btn.focus(); }
+    });
   }
+
+  var baseTitle = document.title;
+  var first = true;
 
   if (!views.length) return;
 
@@ -41,7 +47,15 @@
     }
     if (ask) ask.hidden = name.indexOf('oferta-') !== 0;
     closeMenu();
-    window.scrollTo(0,0);
+    window.scrollTo({top:0, left:0, behavior:'instant'});
+    var current = document.querySelector('[data-view="' + name + '"]');
+    var h = current && current.querySelector('h1');
+    document.title = (name === 'start' || !h) ? baseTitle : h.textContent + ' - ZUK Makarski';
+    if (!first && h) {
+      h.setAttribute('tabindex','-1');
+      h.focus({preventScroll:true});
+    }
+    first = false;
   }
 
   window.addEventListener('hashchange', show);
