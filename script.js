@@ -34,6 +34,10 @@
       location.replace('kontenery.html');
       return;
     }
+    if (name === 'oferta-pogrzeby') {
+      location.replace('https://pogrzeby-makarscy.pl/');
+      return;
+    }
     var found = false;
     views.forEach(function(v){ if (v.getAttribute('data-view') === name) found = true; });
     if (!found) name = 'start';
