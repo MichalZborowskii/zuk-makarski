@@ -1,0 +1,33 @@
+name: Deploy na Synlogia
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Wgrywa tylko pliki z repo do /public. Plików, których nie ma w repo
+      # (.htaccess, stary Laravel poza public/), akcja nie usuwa ani nie nadpisuje.
+      - name: Wgraj pliki przez FTPS
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          port: 2103
+          username: ${{ secrets.FTP_USER }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          security: loose
+          local-dir: ./
+          server-dir: ./public/
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            README.md
+            **/.DS_Store
+            .htaccess
