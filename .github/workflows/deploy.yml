@@ -13,6 +13,8 @@ jobs:
 
       # Wgrywa tylko pliki z repo do /public. Plików, których nie ma w repo
       # (.htaccess, stary Laravel poza public/), akcja nie usuwa ani nie nadpisuje.
+      - name: Usun noindex (tylko produkcja, podglad GitHub Pages zostaje z noindex)
+        run: sed -i '/<meta name="robots" content="noindex,nofollow">/d' *.html && ! grep -l noindex *.html
       - name: Wgraj pliki przez FTPS
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
