@@ -25,7 +25,7 @@ img{display:block;max-width:100%;height:auto}
 a{color:var(--teal-dark)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--teal-dark);outline-offset:2px}
 h1,h2,h3,p,ul,figure,dl{margin:0}
-h1{font-size:2.15rem;line-height:1.18;font-weight:700;text-wrap:balance}
+h1,h2.h1{font-size:2.15rem;line-height:1.18;font-weight:700;text-wrap:balance}
 h2{font-size:1.55rem;line-height:1.25;font-weight:700;text-wrap:balance}
 h3{font-size:1.2rem;line-height:1.3;font-weight:700}
 .wrap{max-width:1072px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
@@ -237,7 +237,7 @@ h3{font-size:1.2rem;line-height:1.3;font-weight:700}
   .k-sizes,.k-steps,.k-waste{grid-template-columns:minmax(0,1fr)}
   .trust .btn{width:100%}
   body{font-size:17px}
-  h1{font-size:1.75rem}
+  h1,h2.h1{font-size:1.75rem}
   h2{font-size:1.35rem}
   .section{padding-block:38px}
   .photos.three{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -273,7 +273,7 @@ h3{font-size:1.2rem;line-height:1.3;font-weight:700}
   .spec dd,.data dd{padding-top:2px}
   .logo img{height:44px}
 }
-h1[tabindex="-1"]:focus{outline:none}
+h1[tabindex="-1"]:focus,h2.h1[tabindex="-1"]:focus{outline:none}
 
 /* === Baner cookies (Consent Mode v2) - przeniesione ze strony pogrzeby-makarscy.pl 14.12.2026 === */
 .cm-banner,.cm-modal,.cm-fab{--accent:#00b847;--ink-deep:var(--green-deep);--on-accent:#ffffff;--paper-alt:var(--surface);--sans:var(--font);--serif:var(--font)}
